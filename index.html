@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Liquid Gradient + Sound Switcher</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- 🔥 Gooey Filter -->
+    <svg style="display: none">
+      <filter id="goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="15" result="blur" />
+        <feColorMatrix
+          in="blur"
+          mode="matrix"
+          values="
+        1 0 0 0 0
+        0 1 0 0 0
+        0 0 1 0 0
+        0 0 0 25 -10"
+          result="goo"
+        />
+        <feBlend in="SourceGraphic" in2="goo" />
+      </filter>
+    </svg>
+
+    <div class="card">
+      <h1>🔥 Liquid Gradient Switcher</h1>
+      <p>Click buttons → smooth gradient + sound + liquid UI</p>
+
+      <div class="row">
+        <button class="btn red" data-key="red">Red</button>
+        <button class="btn blue" data-key="blue">Blue</button>
+        <button class="btn green" data-key="green">Green</button>
+        <button class="btn yellow" data-key="yellow">Yellow</button>
+        <button class="btn reset" data-key="reset">Reset</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
